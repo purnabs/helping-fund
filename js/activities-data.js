@@ -48,8 +48,8 @@ const ACTIVITIES = [
     id: "sample-emergency",
     title: "प्रधानमन्त्री राहत कोषमा रु. २० हजार आर्थिक सहयोग",
     category: "Emergency",
-    date: "Date to be added",
-    location: "Location, Nepal",
+    date: "2026-8-25",
+    location: "rasuwa, Nepal",
     cover: "images/emergency/emergency.png",
     summary: "मानवीय सेवा नै सबैभन्दा ठूलो धर्म हो। विपत्तिमा परेकालाई सहयोग गर्नु हामी सबैको साझा दायित्व हो।",
     description: [
